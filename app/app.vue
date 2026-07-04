@@ -117,7 +117,7 @@ const experiences = [
     company: "BRG - Cesenatico, Italy",
     duration: "Apr 2025 - Present",
     description:
-      "Creating scalable APIs utilizing ASP.NET Core and EF Core, tuning SQL Server, deploying services to Microsoft Azure, and employing Redis caching, Azure Service Bus, and .NET 8 architectural enhancements.",
+      "Creating scalable APIs utilizing ASP.NET Core and EF Core, tuning SQL Server, deploying services to Microsoft Azure, contributing to Hoteldoor architecture and development, and employing Redis caching and Azure Service Bus.",
   },
   {
     role: "Full-Stack Developer",
@@ -191,10 +191,10 @@ useHead({
         "Explore Michele Montesi's experience across ASP.NET Core, Angular, Azure, and Keycloak/OAuth2 projects.",
     },
     { property: "og:type", content: "website" },
-    { property: "og:url", content: "https://michelemontesi.uk" },
+    { property: "og:url", content: "https://michelemontesi.com" },
     {
       property: "og:image",
-      content: "https://michelemontesi.uk/images/avatar.png",
+      content: "https://michelemontesi.com/images/avatar.png",
     },
     { name: "twitter:card", content: "summary_large_image" },
     {
@@ -208,7 +208,7 @@ useHead({
     },
     {
       name: "twitter:image",
-      content: "https://michelemontesi.uk/images/avatar.png",
+      content: "https://michelemontesi.com/images/avatar.png",
     },
   ],
   noscript: [
